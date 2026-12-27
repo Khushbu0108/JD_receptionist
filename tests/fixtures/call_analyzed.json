@@ -1,0 +1,44 @@
+{
+  "event": "call_analyzed",
+  "call": {
+    "call_type": "phone_call",
+    "call_id": "call_sim_7f3b2a9c4d1e",
+    "agent_id": "agent_jd_telecom_test",
+    "agent_name": "JD Telecom Receptionist",
+    "agent_version": 3,
+    "call_status": "ended",
+    "direction": "inbound",
+    "from_number": "+15125550147",
+    "to_number": "+15125550100",
+    "start_timestamp": 1766005200000,
+    "end_timestamp": 1766005394000,
+    "duration_ms": 194000,
+    "disconnection_reason": "user_hangup",
+    "transcript": "Agent: Thank you for calling JD Telecom. How can I help you today?\nUser: Hi, this is Maria Lopez, I'm the general manager at the Hampton Inn on Research Boulevard. Our guest Wi-Fi is down on the third and fourth floors.\nAgent: I'm sorry to hear that, Maria. I'll make sure our technical support team gets this. Can you confirm the property address?\nUser: 9800 Research Boulevard, Austin, Texas 78759.\nAgent: Thank you. What's the best number to call you back on?\nUser: My cell, 512-555-0199.\nAgent: And an email address?\nUser: maria.lopez@hamptonresearch.example.com\nAgent: When did the problem start?\nUser: About two hours ago. Guests are complaining, so it's pretty urgent.\nAgent: Understood. I've recorded that the guest Wi-Fi on floors three and four has been down for about two hours and that it's urgent. Our administration team will review your request and contact you. Is there anything else?\nUser: No, that's it. Thanks.\nAgent: Thank you for calling JD Telecom. Goodbye.\n",
+    "transcript_object": [
+      { "role": "agent", "content": "Thank you for calling JD Telecom. How can I help you today?", "words": [] },
+      { "role": "user", "content": "Hi, this is Maria Lopez, I'm the general manager at the Hampton Inn on Research Boulevard. Our guest Wi-Fi is down on the third and fourth floors.", "words": [] }
+    ],
+    "recording_url": "https://dxc03zgurdly9.cloudfront.net/sim/call_sim_7f3b2a9c4d1e/recording.wav",
+    "public_log_url": "https://dxc03zgurdly9.cloudfront.net/sim/call_sim_7f3b2a9c4d1e/public.log",
+    "call_analysis": {
+      "call_summary": "Maria Lopez, general manager of the Hampton Inn on Research Boulevard, reported that guest Wi-Fi has been down on the third and fourth floors for about two hours. She considers it urgent and asked for a callback on her cell.",
+      "in_voicemail": false,
+      "user_sentiment": "Negative",
+      "call_successful": true,
+      "custom_analysis_data": {
+        "caller_details": "Maria Lopez, General Manager, Hampton Inn Research Blvd",
+        "request_type": "Technical Support",
+        "request_summary": "Guest Wi-Fi outage on floors 3 and 4",
+        "customer_name": "Maria Lopez",
+        "Property_name": "Hampton Inn",
+        "property_address": "9800 Research Boulevard, Austin, TX 78759",
+        "callback_number": "512-555-0199",
+        "customer_email": "maria.lopez@hamptonresearch.example.com",
+        "issue_description": "Guest Wi-Fi has been down on the third and fourth floors for about two hours. Guests are complaining.",
+        "urgency": "High"
+      }
+    },
+    "metadata": {}
+  }
+}

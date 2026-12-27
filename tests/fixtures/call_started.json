@@ -1,0 +1,17 @@
+{
+  "event": "call_started",
+  "call": {
+    "call_type": "phone_call",
+    "call_id": "call_sim_7f3b2a9c4d1e",
+    "agent_id": "agent_jd_telecom_test",
+    "agent_name": "JD Telecom Receptionist",
+    "agent_version": 3,
+    "call_status": "ongoing",
+    "direction": "inbound",
+    "from_number": "+15125550147",
+    "to_number": "+15125550100",
+    "start_timestamp": 1766005200000,
+    "metadata": {},
+    "retell_llm_dynamic_variables": {}
+  }
+}

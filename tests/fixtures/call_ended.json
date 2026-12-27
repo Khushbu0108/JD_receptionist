@@ -1,0 +1,21 @@
+{
+  "event": "call_ended",
+  "call": {
+    "call_type": "phone_call",
+    "call_id": "call_sim_7f3b2a9c4d1e",
+    "agent_id": "agent_jd_telecom_test",
+    "agent_name": "JD Telecom Receptionist",
+    "agent_version": 3,
+    "call_status": "ended",
+    "direction": "inbound",
+    "from_number": "+15125550147",
+    "to_number": "+15125550100",
+    "start_timestamp": 1766005200000,
+    "end_timestamp": 1766005394000,
+    "duration_ms": 194000,
+    "disconnection_reason": "user_hangup",
+    "transcript": "Agent: Thank you for calling JD Telecom. How can I help you today?\nUser: Hi, this is Maria Lopez, I'm the general manager at the Hampton Inn on Research Boulevard. Our guest Wi-Fi is down on the third and fourth floors.\n",
+    "recording_url": "https://dxc03zgurdly9.cloudfront.net/sim/call_sim_7f3b2a9c4d1e/recording.wav",
+    "metadata": {}
+  }
+}
